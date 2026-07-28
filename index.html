@@ -1,0 +1,92 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Facebook Lite</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+
+  <body>
+    <div class="container mt-5">
+      <h1 class="text-center">
+        Facebook Lite Friend Recommendation System
+      </h1>
+
+      <div class="row">
+        <div class="col-md-6">
+          <div class="card">
+            <div class="card-header">Add Friendship</div>
+
+            <div class="card-body">
+              <form action="/add_friendship" method="post">
+                <input
+                  class="form-control mb-2"
+                  name="user1"
+                  placeholder="User 1"
+                />
+
+                <input
+                  class="form-control mb-2"
+                  name="user2"
+                  placeholder="User 2"
+                />
+
+                <button class="btn btn-primary">
+                  Add Friendship
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card">
+            <div class="card-header">
+              Friend Recommendation
+            </div>
+
+            <div class="card-body">
+              <form action="/recommend" method="post">
+                <input
+                  class="form-control mb-2"
+                  name="user"
+                  placeholder="Username"
+                />
+
+                <button class="btn btn-success">
+                  Recommend
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <a class="btn btn-dark" href="/network">
+          View Network
+        </a>
+
+        <a class="btn btn-warning" href="/undo">
+          Undo Last Friendship
+        </a>
+
+        <a class="btn btn-info" href="/search">
+          Search User
+        </a>
+
+        <a class="btn btn-secondary" href="/bfs">
+          BFS Traversal
+        </a>
+      </div>
+    </div>
+  </body>
+</html>

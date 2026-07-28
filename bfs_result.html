@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <head>
+    <title>BFS Result</title>
+  </head>
+  <body>
+    <h2>BFS Traversal Starting From {{ user }}</h2>
+
+    <ul>
+      {% for person in traversal %}
+      <li>{{ person }}</li>
+      {% endfor %}
+    </ul>
+
+    <a href="/">Back</a>
+  </body>
+</html>

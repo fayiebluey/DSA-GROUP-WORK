@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Recommendations</title>
+  </head>
+  <body>
+    <h1>Recommendations for {{ user }}</h1>
+
+    {% if recommendations %}
+
+    <ul>
+      {% for person, count in recommendations %}
+      <li>{{ person }} ({{ count }} mutual friends)</li>
+      {% endfor %}
+    </ul>
+
+    {% else %}
+
+    <p>No recommendations found.</p>
+
+    {% endif %}
+
+    <a href="/">Back</a>
+  </body>
+</html>

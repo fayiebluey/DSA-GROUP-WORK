@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Result</title>
+  </head>
+  <body>
+    <h2>Search Result</h2>
+
+    {% if found %}
+    <h3>{{ user }} Found</h3>
+    {% else %}
+    <h3>{{ user }} Not Found</h3>
+    {% endif %}
+
+    <a href="/">Back</a>
+  </body>
+</html>

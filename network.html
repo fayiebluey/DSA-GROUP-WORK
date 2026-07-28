@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Network</title>
+  </head>
+  <body>
+    <h1>Social Network</h1>
+
+    {% for user, friends in graph.items() %}
+    <p>
+      <strong>{{ user }}</strong>
+      : {{ friends }}
+    </p>
+    {% endfor %}
+
+    <a href="/">Back</a>
+  </body>
+</html>
